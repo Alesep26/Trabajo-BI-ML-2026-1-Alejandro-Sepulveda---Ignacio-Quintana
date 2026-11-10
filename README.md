@@ -3,4 +3,7 @@ Repositorio preliminar para la realizacion del Trabajo Semestral de la asignatur
 
 Como propuesta inicial, se busca usar las bases de datos acerca de el estado del clima local en distintas ciudades de España, junto con las caracteristicas del mercado de energia, con la finalidad de crear un modelo predictivo del precio de la energia en este pais, con actualizaciones de esta de manera horaria
 
+Como primer paso, se extrajo los datos de las bases de datos que se utilizaran, denominados energy_dataset y weather_features que son registros de datos acerca del mercado de electricidad y las caracteristicas meteorologicas de España respectivamente.
+Esto se realiza debido a que un gran porcentaje de la electricidad en España son de fuentes renovables, especificamente la energia eolica contempla el 21.6% de la electricidad y la fotovoltaica el 18.4%. Ademas, estas son las principales fuentes que presentan fluctuacion en su produccion, por lo que estas provocarian cambios en el precio de la electricidad durante el dia
+
 Alejandro Sepulveda - Ignacio Quintana
