@@ -1,0 +1,148 @@
+{
+ "zona": "Europe/Madrid",
+ "mw_medio": 10,
+ "nivel_rango": 0.8,
+ "rangos_total_10mw": {
+  "1": [
+   -17.243,
+   14.046
+  ],
+  "2": [
+   -42.105,
+   31.903
+  ],
+  "3": [
+   -70.313,
+   54.19
+  ],
+  "4": [
+   -103.821,
+   80.529
+  ],
+  "5": [
+   -136.718,
+   109.502
+  ],
+  "6": [
+   -169.79,
+   133.79
+  ],
+  "7": [
+   -202.754,
+   158.922
+  ],
+  "8": [
+   -232.489,
+   184.285
+  ],
+  "9": [
+   -260.723,
+   212.227
+  ]
+ },
+ "variables": [
+  "precio_t",
+  "precio_t1",
+  "precio_t2",
+  "precio_t3",
+  "precio_media24",
+  "precio_media168",
+  "volatilidad24",
+  "desvio_t",
+  "desvio_t1",
+  "desvio_dia",
+  "desvio_media24",
+  "desvio_media168",
+  "desvio_media672",
+  "precio_op",
+  "precio_op_t",
+  "cambio_op",
+  "carga_op",
+  "eolica_op",
+  "solar_op",
+  "residual_op",
+  "desvio_carga_t1",
+  "desvio_eolica_t1",
+  "gen_gas_t1",
+  "gen_carbon_t1",
+  "gen_hidro_t1",
+  "gen_nuclear_t1",
+  "precio_ayer",
+  "precio_semana",
+  "desvio_ayer",
+  "hora",
+  "dia_semana",
+  "mes",
+  "fin_de_semana",
+  "otro_dia"
+ ],
+ "referencia": [
+  "precio_op",
+  "desvio_t"
+ ],
+ "hiperparametros": {
+  "n_estimators": 1050,
+  "learning_rate": 0.023413394626949607,
+  "max_depth": 7,
+  "min_child_weight": 1.6412740612515326,
+  "subsample": 0.7203063345782954,
+  "colsample_bytree": 0.8901140741068636,
+  "reg_lambda": 0.4673838258063747
+ },
+ "mae_2018": {
+  "1": {
+   "Mercado diario": 8.861,
+   "Persistencia": 2.259,
+   "Mercado diario + desvío de ahora": 1.494,
+   "XGBoost": 1.064
+  },
+  "2": {
+   "Mercado diario": 8.861,
+   "Persistencia": 4.127,
+   "Mercado diario + desvío de ahora": 2.447,
+   "XGBoost": 1.653
+  },
+  "3": {
+   "Mercado diario": 8.861,
+   "Persistencia": 5.712,
+   "Mercado diario + desvío de ahora": 3.211,
+   "XGBoost": 2.011
+  },
+  "4": {
+   "Mercado diario": 8.861,
+   "Persistencia": 6.994,
+   "Mercado diario + desvío de ahora": 3.804,
+   "XGBoost": 2.299
+  },
+  "5": {
+   "Mercado diario": 8.861,
+   "Persistencia": 7.9,
+   "Mercado diario + desvío de ahora": 4.249,
+   "XGBoost": 2.456
+  },
+  "6": {
+   "Mercado diario": 8.861,
+   "Persistencia": 8.449,
+   "Mercado diario + desvío de ahora": 4.571,
+   "XGBoost": 2.609
+  },
+  "7": {
+   "Mercado diario": 8.861,
+   "Persistencia": 8.66,
+   "Mercado diario + desvío de ahora": 4.765,
+   "XGBoost": 2.66
+  },
+  "8": {
+   "Mercado diario": 8.861,
+   "Persistencia": 8.579,
+   "Mercado diario + desvío de ahora": 4.879,
+   "XGBoost": 2.724
+  },
+  "9": {
+   "Mercado diario": 8.861,
+   "Persistencia": 8.365,
+   "Mercado diario + desvío de ahora": 4.947,
+   "XGBoost": 2.765
+  }
+ }
+}
