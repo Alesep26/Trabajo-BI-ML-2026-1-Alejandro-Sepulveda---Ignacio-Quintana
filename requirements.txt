@@ -1,2 +1,14 @@
-pandas
-matplotlib
+# Versiones con las que se ejecutó el notebook (Python 3.13.9)
+jupyter
+matplotlib==3.10.6
+numpy==2.3.5
+optuna==5.0.0
+pandas==2.3.3
+requests
+scikit-learn==1.7.2
+scipy==1.16.3
+shap==0.52.0
+xgboost==3.4.1
+# Interfaz de la versión 2.0 (app_proyeccion.py)
+plotly==6.3.0
+streamlit==1.51.0
