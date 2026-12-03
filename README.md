@@ -77,6 +77,10 @@ Fuente: [Hourly energy demand generation and weather](https://www.kaggle.com/dat
 | Gerencia | Saber si la herramienta mejora la planificación | Error y desviación de cada horizonte (interfaz y figuras) | Mensual o trimestral |
 | Analista de datos | Mantener el pipeline funcionando | Contrato de datos, prueba de fuga, monitoreo y reentrenamiento | Trimestral o ante una alarma |
 
+## Arquitectura
+
+![Arquitectura de la solución](figuras/arquitectura.png)
+
 ## Resultados
 
 ![Error según el horizonte](figuras/error_por_horizonte.png)
